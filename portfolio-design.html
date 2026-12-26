@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Suman Guha Neogi — Full-Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- ↓↓↓ এই <style> ব্লকের ভেতরের সবটা তোমার React প্রজেক্টের src/style.css-এ যাবে ↓↓↓ -->
+  
+</head>
+
+<body>
+  <!-- <html data-theme="dark"> দিলে dark mode দেখাবে -->
+
+  <!-- ========== Navbar ========== --> done
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">Suman<span>.</span></a>
+
+      <ul class="nav-links">
+        <li><a href="#about" class="active">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="icon-btn" title="Toggle theme">🌙</button>
+        <button class="icon-btn menu-btn" title="Menu">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== Hero ========== --> done
+  <header class="hero" id="home">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <div class="status-pill"><span class="status-dot"></span> Open to new opportunities</div>
+          <h1>Hi, I'm <span class="highlight">Suman</span>.<br />I build web apps end to end.</h1>
+          <p class="hero-role">// Full-Stack Developer · PHP · Laravel · React · Node.js</p>
+          <p class="hero-intro">
+            7+ years turning business problems into fast, secure web applications —
+            from e-commerce and CRM to e-learning and procurement platforms.
+          </p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">View my work →</a>
+            <a href="#" class="btn btn-outline">⬇ Download CV</a>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="code-top"><i></i><i></i><i></i></div>
+<pre class="code-body"><span class="k">const</span> suman = {
+  role: <span class="s">'Full-Stack Developer'</span>,
+  location: <span class="s">'Kolkata, India'</span>,
+  backend: [<span class="s">'Laravel'</span>, <span class="s">'Node.js'</span>],
+  frontend: [<span class="s">'React'</span>, <span class="s">'JavaScript'</span>],
+  database: [<span class="s">'MySQL'</span>, <span class="s">'MongoDB'</span>],
+  <span class="c">// always learning ✨</span>
+};</pre>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat">
+          <div class="stat-num">7<span>+</span></div>
+          <div class="stat-label">Years of experience</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">20<span>+</span></div>
+          <div class="stat-label">Projects delivered</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">7</div>
+          <div class="stat-label">Payment gateways integrated</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========== About ========== --> done
+  <section id="about">
+    <div class="container">
+      <p class="section-label">About me</p>
+      <h2 class="section-title">A developer who likes clean,<br />working software.</h2>
+
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I'm a <strong>full-stack developer</strong> who has spent 7+ years building web
+            applications with <strong>Laravel, PHP, React and Node.js</strong>. I enjoy designing
+            the whole flow — the database, the REST API, and the screen the user finally touches.
+          </p>
+          <p>
+            I've solo-built platforms like an online tutoring system with live video classes,
+            an enterprise ESG audit tool, and procurement systems with multi-level approvals.
+          </p>
+          <p>
+            I care about <strong>clean architecture</strong> (MVC, SOLID, Repository Pattern),
+            <strong>security</strong> (JWT, OAuth, RBAC) and shipping with <strong>CI/CD</strong>.
+          </p>
+        </div>
+
+        <ul class="fact-list">
+          <li><span>Location</span><span>Kolkata, India</span></li>
+          <li><span>Education</span><span>B.Tech, CSE (2017)</span></li>
+          <li><span>Focus</span><span>Laravel · React · Node.js</span></li>
+          <li><span>Languages</span><span>Bengali · Hindi · English</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Skills ========== --> done
+  <section id="skills" class="skills-section">
+    <div class="container">
+      <p class="section-label">Skills</p>
+      <h2 class="section-title">Tools I work with</h2>
+
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3><span class="skill-icon">⚙️</span> Backend</h3>
+          <div class="chips">
+            <span class="chip">PHP</span><span class="chip">Laravel 11</span>
+            <span class="chip">Node.js</span><span class="chip">Express.js</span>
+            <span class="chip">CodeIgniter</span><span class="chip">REST APIs</span>
+            <span class="chip">Eloquent ORM</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <h3><span class="skill-icon">🎨</span> Frontend</h3>
+          <div class="chips">
+            <span class="chip">React.js</span><span class="chip">Hooks</span>
+            <span class="chip">Context API</span><span class="chip">React Router</span>
+            <span class="chip">JavaScript</span><span class="chip">HTML5</span>
+            <span class="chip">CSS3</span><span class="chip">Bootstrap</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <h3><span class="skill-icon">🗄️</span> Database</h3>
+          <div class="chips">
+            <span class="chip">MySQL</span><span class="chip">MongoDB</span>
+            <span class="chip">Supabase</span><span class="chip">Query Optimization</span>
+            <span class="chip">Indexing</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <h3><span class="skill-icon">🔐</span> Architecture &amp; Security</h3>
+          <div class="chips">
+            <span class="chip">MVC</span><span class="chip">OOP</span>
+            <span class="chip">SOLID</span><span class="chip">Repository Pattern</span>
+            <span class="chip">JWT</span><span class="chip">OAuth</span>
+            <span class="chip">RBAC</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <h3><span class="skill-icon">💳</span> Integrations</h3>
+          <div class="chips">
+            <span class="chip">Razorpay</span><span class="chip">Stripe</span>
+            <span class="chip">PayPal</span><span class="chip">PhonePe</span>
+            <span class="chip">Zoom API</span><span class="chip">Socket.IO</span>
+            <span class="chip">WhatsApp &amp; SMS</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <h3><span class="skill-icon">🚀</span> DevOps &amp; Tools</h3>
+          <div class="chips">
+            <span class="chip">Git</span><span class="chip">GitHub Actions</span>
+            <span class="chip">CI/CD</span><span class="chip">Firebase Hosting</span>
+            <span class="chip">Postman</span><span class="chip">Composer</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Experience ========== --> done
+  <section id="experience">
+    <div class="container">
+      <p class="section-label">Experience</p>
+      <h2 class="section-title">Where I've worked</h2>
+
+      <ol class="timeline">
+        <li class="job">
+          <div class="job-head">
+            <h3 class="job-title">Senior Full-Stack Developer · <span class="job-company">Shyam Future Tech</span></h3>
+            <span class="job-date">Feb 2024 – Aug 2026</span>
+          </div>
+          <ul>
+            <li>Architected scalable Laravel applications using MVC, SOLID and the Repository Pattern.</li>
+            <li>Designed secure REST APIs with JWT auth and role-based authorization for web and mobile.</li>
+            <li>Ran code reviews and resolved production issues with frontend and QA teams.</li>
+          </ul>
+        </li>
+
+        <li class="job">
+          <div class="job-head">
+            <h3 class="job-title">Laravel Developer · <span class="job-company">Ivan Infotech</span></h3>
+            <span class="job-date">Feb 2022 – Jan 2024</span>
+          </div>
+          <ul>
+            <li>Built full-lifecycle Laravel applications, backend modules and REST APIs.</li>
+            <li>Worked on projects with React.js frontends and Node.js / Express.js APIs.</li>
+          </ul>
+        </li>
+
+        <li class="job">
+          <div class="job-head">
+            <h3 class="job-title">Software Developer · <span class="job-company">Reddensoft</span></h3>
+            <span class="job-date">Dec 2020 – Mar 2022</span>
+          </div>
+          <ul>
+            <li>Developed and maintained database-driven PHP and CodeIgniter applications.</li>
+          </ul>
+        </li>
+
+        <li class="job">
+          <div class="job-head">
+            <h3 class="job-title">PHP Developer · <span class="job-company">Webbies</span></h3>
+            <span class="job-date">Feb 2018 – 2020</span>
+          </div>
+          <ul>
+            <li>Built dynamic PHP web apps, custom CMS modules and MySQL-driven features.</li>
+          </ul>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ========== Projects ========== -->
+  <section id="projects" class="skills-section">
+    <div class="container">
+      <p class="section-label">Projects</p>
+      <h2 class="section-title">Selected work</h2>
+
+      <div class="project-filters">
+        <button class="filter-btn active">All</button>
+        <button class="filter-btn">React</button>
+        <button class="filter-btn">Laravel</button>
+        <button class="filter-btn">E-commerce</button>
+        <button class="filter-btn">Real-time</button>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-top">
+            <div class="project-emoji">🛍️</div>
+            <span class="badge wip">In progress</span>
+          </div>
+          <h3>Soptoporni</h3>
+          <p>Online store for a handmade clothing shop — one-of-a-kind pieces, sold-out tracking, admin panel and WhatsApp ordering.</p>
+          <div class="tech-list">
+            <span class="tech">React</span><span class="tech">Supabase</span><span class="tech">GitHub Actions</span>
+          </div>
+          <div class="project-links"><a href="#">Live ↗</a><a href="#">Code ↗</a></div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <div class="project-emoji">🛒</div>
+            <span class="badge solo">Personal</span>
+          </div>
+          <h3>Amar Dokan</h3>
+          <p>E-commerce demo with cart, quantity rules, coupons, URL-based filters and a validated checkout flow.</p>
+          <div class="tech-list">
+            <span class="tech">React</span><span class="tech">Context</span><span class="tech">useReducer</span><span class="tech">Router</span>
+          </div>
+          <div class="project-links"><a href="#">Live ↗</a><a href="#">Code ↗</a></div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <div class="project-emoji">🎓</div>
+            <span class="badge solo">Solo build</span>
+          </div>
+          <h3>HanaTutor</h3>
+          <p>Global online tutoring platform with 3 user roles, live video classrooms, real-time chat and international payments.</p>
+          <div class="tech-list">
+            <span class="tech">Laravel 11</span><span class="tech">Socket.IO</span><span class="tech">ZEGOCLOUD</span><span class="tech">PayPal</span>
+          </div>
+          <div class="project-links"><a href="#">Details ↗</a></div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <div class="project-emoji">🌱</div>
+            <span class="badge">Team</span>
+          </div>
+          <h3>ESGSlate</h3>
+          <p>Enterprise ESG audit platform with 5 roles, RBAC, region-specific question sets and automated reports.</p>
+          <div class="tech-list">
+            <span class="tech">Laravel</span><span class="tech">MySQL</span><span class="tech">JavaScript</span>
+          </div>
+          <div class="project-links"><a href="#">Details ↗</a></div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <div class="project-emoji">📦</div>
+            <span class="badge solo">Solo build</span>
+          </div>
+          <h3>Trustea ProcureLite &amp; VMS</h3>
+          <p>Procurement platform with multi-level approvals, plus vendor management with invoices, audit trails and dashboards.</p>
+          <div class="tech-list">
+            <span class="tech">Laravel</span><span class="tech">Repository Pattern</span><span class="tech">MySQL</span>
+          </div>
+          <div class="project-links"><a href="#">Details ↗</a></div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <div class="project-emoji">📚</div>
+            <span class="badge">Team</span>
+          </div>
+          <h3>Oxford Bookstore</h3>
+          <p>Book e-commerce site with Razorpay payments, social login, Excel import/export and courier tracking.</p>
+          <div class="tech-list">
+            <span class="tech">Laravel 9</span><span class="tech">Razorpay</span><span class="tech">Socialite</span>
+          </div>
+          <div class="project-links"><a href="#">Live ↗</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Contact ========== -->
+  <section id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p class="section-label">Contact</p>
+          <h2 class="section-title">Let's build<br />something together.</h2>
+          <p>Have a project or a role in mind? Send a message — I usually reply within a day.</p>
+          <ul class="contact-links">
+            <li><a href="#">✉️ your-email@example.com</a></li>
+            <li><a href="#">💻 github.com/your-username</a></li>
+            <li><a href="#">🔗 linkedin.com/in/your-profile</a></li>
+          </ul>
+        </div>
+
+        <form class="contact-form">
+          <!-- পাঠানো সফল হলে এটা দেখাবে -->
+          <div class="form-success">✅ Thanks! Your message has been sent.</div>
+
+          <div class="form-field">
+            <label for="name">Name</label>
+            <input id="name" name="name" placeholder="Your name" />
+          </div>
+
+          <!-- ভুল হলে: class="form-field invalid" -->
+          <div class="form-field invalid">
+            <label for="email">Email</label>
+            <input id="email" name="email" placeholder="you@example.com" />
+            <p class="field-error">Please enter a valid email address</p>
+          </div>
+
+          <div class="form-field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Tell me about your project..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Send message →</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Footer ========== --> done
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 Suman Guha Neogi</span>
+      <span>Built with React · Hosted on Firebase</span>
+    </div>
+  </footer>
+
+  <!-- নিচে স্ক্রল করলে দেখাবে -->
+  <button class="icon-btn to-top" title="Back to top">↑</button>
+</body>
+</html>
