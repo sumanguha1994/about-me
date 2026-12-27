@@ -15,7 +15,7 @@ function HeroSection() {
                         </p>
                         <div className="hero-cta">
                             <a href="#projects" className="btn btn-primary">View my work →</a>
-                            <a href="#" className="btn btn-outline">⬇ Download CV</a>
+                            <a href="/Suman_Guha_Neogi_CV.docs" className="btn btn-outline" download>⬇ Download CV</a>
                         </div>
                     </div>
 
