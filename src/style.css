@@ -973,3 +973,46 @@
             max-width: 170px;
         }
     }
+
+    /* ========== ছোট স্ক্রিনে নামের পাশে ছবি ========== */
+    .hero-title-row {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        margin-bottom: 16px;
+    }
+
+    .hero-title-row h1 {
+        flex: 1;
+        min-width: 0;
+        margin: 0;
+    }
+
+    .hero-avatar {
+        display: none;
+        flex-shrink: 0;
+        width: 84px;
+        height: 84px;
+        border-radius: 50%;
+        object-fit: cover;
+        object-position: center 30%;
+        border: 3px solid var(--accent);
+        box-shadow: 0 0 0 5px var(--accent-soft);
+    }
+
+    @media (max-width: 900px) {
+        .hero-avatar {
+            display: block;
+        }
+
+        .hero-side .hero-photo {
+            display: none;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .hero-avatar {
+            width: 64px;
+            height: 64px;
+        }
+    }

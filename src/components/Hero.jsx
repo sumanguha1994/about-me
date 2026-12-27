@@ -8,7 +8,10 @@ function HeroSection() {
                 <div className="hero-grid">
                     <div>
                         <div className="status-pill"><span className="status-dot"></span> Open to new opportunities</div>
-                        <h1>Hi, I'm <span className="highlight">Suman</span>.<br />I build web apps end to end.</h1>
+                        <div className="hero-title-row">
+                            <h1>Hi, I'm <span className="highlight">Suman</span>.<br />I build web apps end to end.</h1>
+                            <img src={photo} alt="Suman Guha Neogi" className="hero-avatar" width="84" height="84" />
+                        </div>
                         <p className="hero-role">// Full-Stack Developer · PHP · Laravel · React · Node.js</p>
                         <p className="hero-intro">
                             7+ years turning business problems into fast, secure web applications —
