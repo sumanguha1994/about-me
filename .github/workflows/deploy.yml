@@ -1,0 +1,47 @@
+name: Deploy Portfolio
+
+on: 
+  push:
+    branches: [ master ]
+  pull_request:
+    branches: [ master ]
+
+permissions:
+  contents: read
+
+jobs:
+  suman-react-build:
+    runs-on: ubuntu-latest
+
+    steps:
+      #1. repo theke code neoya
+      - name: Checkout codes
+        uses: actions/checkout@v4
+
+      #2. nodejs setup kora
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      #3. nodejs installation
+      - name: Install packages
+        run: npm ci
+
+      #4. .env ba environment tairy kora
+      # - name: Setup environment
+      #   run: cp .env.example .env
+
+      #5. build & test 
+      - name: Build project
+        run: npm run build
+
+      #6. Deploy to firebase
+      - name: Deploy to Firebase Hosting
+        if: github.event_name == 'push'
+        uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_SUMAN_GUHA_NEOGI_PORTFOLIO }}
+          channelId: live
+          projectId: suman-guha-neogi-portfolio
