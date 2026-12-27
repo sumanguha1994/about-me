@@ -5,6 +5,8 @@ import About from './components/About.jsx'
 import Skills from './components/Skills.jsx'
 import Footer from './components/Footer.jsx'
 import Experience from './components/Experience.jsx'
+import ContactUs from './components/ContactUs.jsx'
+import ProjectCard from './components/ProjectCard.jsx'
 
 function App() {
   return (
@@ -14,6 +16,8 @@ function App() {
         <About />
         <Skills />
         <Experience />
+        <ProjectCard />
+        <ContactUs />
         <Footer />
       </>
   )
