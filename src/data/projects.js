@@ -55,7 +55,7 @@ const projects = [
         description: 'Book e-commerce site with Razorpay payments, social login, Excel import/export and courier tracking.',
         tech: ['Laravel 10', 'MySQL', 'JQuery', 'Tracking', 'Razorpay', 'Socialite'],
         tags: ['Laravel', 'E-commerce'],
-        badge: 'solo',
+        badge: 'team',
         links: [
             { label: 'Live', url: '#' },
             { label: 'Details', url: '#' }
