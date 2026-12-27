@@ -871,3 +871,105 @@
             grid-template-columns: 1fr;
         }
     }
+
+
+    /* ========== Hero photo ========== */
+    .hero-photo {
+        position: relative;
+        width: 100%;
+        max-width: 400px;
+        margin: 0 auto;
+        justify-self: center;
+    }
+
+    .hero-photo::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        border-radius: 28px;
+        background: linear-gradient(135deg, var(--accent), color-mix(in srgb, var(--accent) 35%, transparent));
+        transform: rotate(6deg) translate(14px, 10px);
+        z-index: 0;
+    }
+
+    .hero-photo img {
+        position: relative;
+        z-index: 1;
+        display: block;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1 / 1;
+        object-fit: cover;
+        border-radius: 28px;
+        border: 6px solid var(--surface);
+        box-shadow: var(--shadow);
+    }
+
+    .photo-badge {
+        position: absolute;
+        z-index: 2;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 8px 14px;
+        border-radius: 999px;
+        background: var(--surface);
+        color: var(--text);
+        border: 1px solid var(--line);
+        box-shadow: var(--shadow);
+        font-size: 14px;
+        font-weight: 700;
+        white-space: nowrap;
+        animation: float 4s ease-in-out infinite;
+    }
+
+    .photo-badge-top {
+        top: 18px;
+        right: -18px;
+    }
+
+    .photo-badge-bottom {
+        bottom: 22px;
+        left: -22px;
+        animation-delay: 2s;
+    }
+
+    @keyframes float {
+
+        0%,
+        100% {
+            transform: translateY(0);
+        }
+
+        50% {
+            transform: translateY(-8px);
+        }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .photo-badge {
+            animation: none;
+        }
+    }
+
+    .hero-side {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 32px;
+        min-width: 0;
+    }
+
+    .hero-side .hero-photo {
+        max-width: 200px;
+    }
+
+    .hero-side .hero-card {
+        width: 100%;
+    }
+
+    @media (max-width: 900px) {
+        .hero-side .hero-photo {
+            max-width: 170px;
+        }
+    }
