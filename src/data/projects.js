@@ -38,7 +38,7 @@ const projects = [
     {
         id: 'Trustea ProcureLite & VMS',
         emoji: '📦',
-        title: 'ESGSlate',
+        title: 'Trustea ProcureLite & VMS',
         description: 'Procurement platform with multi-level approvals, plus vendor management with invoices, audit trails and dashboards.',
         tech: ['Laravel 12', 'MySQL', 'Repository Pattern', 'JQuery'],
         tags: ['Laravel', 'Repository Pattern'],
@@ -51,7 +51,7 @@ const projects = [
     {
         id: 'Oxford Bookstore',
         emoji: '📚',
-        title: 'ESGSlate',
+        title: 'Oxford Bookstore',
         description: 'Book e-commerce site with Razorpay payments, social login, Excel import/export and courier tracking.',
         tech: ['Laravel 10', 'MySQL', 'JQuery', 'Tracking', 'Razorpay', 'Socialite'],
         tags: ['Laravel', 'E-commerce'],

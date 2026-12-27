@@ -2,6 +2,8 @@ import { useState } from "react";
 import projects from "../data/projects";
 import ProjectCard  from "./ProjectCard";
 
+const tags = ['All', ...new Set(projects.flatMap((project)=> project.tags))];
+
 function ProjectsSection() {
     const [filter, setFilter] = useState('All');
 
@@ -18,11 +20,9 @@ function ProjectsSection() {
                 <h2 className="section-title">Selected work</h2>
 
                 <div className="project-filters">
-                    <button className={filter === 'All' ? 'filter-btn active' : 'filter-btn'} onClick={()=> setFilter('All')}>All</button>
-                    <button className={filter === 'React' ? 'filter-btn active' : 'filter-btn'} onClick={()=> setFilter('React')}>React</button>
-                    <button className={filter === 'Laravel' ? 'filter-btn active' : 'filter-btn'} onClick={()=> setFilter('Laravel')}>Laravel</button>
-                    <button className={filter === 'E-commerce' ? 'filter-btn active' : 'filter-btn'} onClick={()=> setFilter('E-commerce')}>E-commerce</button>
-                    <button className={filter === 'Real-time' ? 'filter-btn active' : 'filter-btn'} onClick={()=> setFilter('Real-time')}>Real-time</button>
+                    {tags.map((tag)=> {
+                        return <button key={tag} className={filter === tag ? 'filter-btn active' : 'filter-btn'} onClick={()=> setFilter(tag)}>{tag}</button>
+                    })}
                 </div>
 
                 <div className="projects-grid">
