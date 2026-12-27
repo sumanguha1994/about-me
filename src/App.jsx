@@ -7,6 +7,7 @@ import Footer from './components/Footer.jsx'
 import Experience from './components/Experience.jsx'
 import ContactUs from './components/ContactUs.jsx'
 import ProjectsSection from './components/Projects.jsx'
+import BackToTop from './components/BackToTop.jsx'
 
 function App() {
   return (
@@ -19,6 +20,7 @@ function App() {
         <ProjectsSection />
         <ContactUs />
         <Footer />
+        <BackToTop />
       </>
   )
 }
