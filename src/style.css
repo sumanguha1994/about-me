@@ -1016,3 +1016,18 @@
             height: 64px;
         }
     }
+
+    .form-error {
+        padding: 14px 16px;
+        border-radius: 10px;
+        background: color-mix(in srgb, #dc2626 12%, transparent);
+        color: #dc2626;
+        font-weight: 500;
+        margin-bottom: 18px;
+    }
+
+    .btn:disabled {
+        opacity: 0.6;
+        cursor: not-allowed;
+        transform: none;
+    }

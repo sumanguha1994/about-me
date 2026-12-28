@@ -22,16 +22,15 @@ function Card({ project }) {
                     )
                 })}
             </div>
-            <div className="project-links">
-                {project.links.length > 0 && (
-                    project.links.map((link) => {
+            {project.links.length > 0 && (
+                <div className="project-links">
+                    {project.links.map((link) => {
                         return (
                             <a key={link.label} href={link.url} target="_blank" rel="noreferrer">{link.label} ↗</a>
                         )
-                    })
-
-                )}
-            </div>
+                    })}
+                </div>
+            )}
         </article>
     )
 }
