@@ -9,6 +9,12 @@ function Card({ project }) {
     const badge = BADGES[project.badge];
     return (
         <article className="project-card">
+            {preview && (
+                <div className="project-preview">
+                    <video src={preview} poster={poster} autoPlay muted loop playsInline preload="metadata" />
+                </div>
+            )}
+            <div className="project-top"></div>
             <div className="project-top">
                 <div className="project-emoji">{project.emoji}</div>
                 <span className={badge.className}>{badge.text}</span>

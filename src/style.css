@@ -1031,3 +1031,21 @@
         cursor: not-allowed;
         transform: none;
     }
+
+
+    .project-preview {
+        margin: -26px -26px 18px;
+        aspect-ratio: 16 / 9;
+        overflow: hidden;
+        border-radius: calc(var(--radius) - 1px) calc(var(--radius) - 1px) 0 0;
+        background: var(--surface-2);
+        border-bottom: 1px solid var(--line);
+    }
+
+    .project-preview video,
+    .project-preview img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }

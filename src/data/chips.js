@@ -29,6 +29,7 @@ const chips = [
         icon: '🚀',
         items: ['Git', 'GitHub Actions', 'CI/CD', 'Firebase Hosting', 'Cpanel', 'Hostinger', 'Postman', 'Composer', 'PM2'],
     }
+    
 ];
 
 export default chips
