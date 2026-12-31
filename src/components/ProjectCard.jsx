@@ -9,9 +9,11 @@ function Card({ project }) {
     const badge = BADGES[project.badge];
     return (
         <article className="project-card">
-            {preview && (
+            {(project.preview || project.poster) && (
                 <div className="project-preview">
-                    <video src={preview} poster={poster} autoPlay muted loop playsInline preload="metadata" />
+                    {project.preview
+                        ? <video src={project.preview} poster={project.poster} autoPlay muted loop playsInline preload="metadata" />
+                        : <img src={project.poster} alt="" loading="lazy" />}
                 </div>
             )}
             <div className="project-top"></div>

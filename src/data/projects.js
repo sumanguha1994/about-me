@@ -205,13 +205,13 @@ const projects = [
         title: 'Sky Dive 3D',
         description: 'A free 3D wingsuit and parachute game in the browser. Race the skies, dodge obstacles, collect coins and land safely.',
         badge: 'solo',
-        tags: ['Three.js', 'JavaScript', 'WebGL', 'Vercel'],
+        tech: ['Three.js', 'JavaScript', 'WebGL', 'Vercel'],
         links: [
-            { label: 'Play ↗', url: 'https://skydive-game-three.vercel.app/' },
+            { label: 'Play', url: 'https://skydive-game-three.vercel.app/' },
             // { label: 'Code ↗', url: 'GitHub লিংক' },
         ],
-        preview: '/projects/skydive.mp4',
-        poster: '/projects/skydive.jpg',
+        // preview: '/projects/skydive.mp4',
+        // poster: '/projects/skydive.jpg',
     },
 ];
 
